@@ -1,0 +1,34 @@
+.venv
+.venv-florence
+.venv-a3tune
+.env
+__pycache__/
+/data/raw/
+/models/
+/outputs/*
+!/outputs/*/
+# Ignore generated subdirectories
+/outputs/*/diagnostics/
+/outputs/*/results/
+/outputs/*/metrics/
+/outputs/*/cache/
+/outputs/*/data/
+/outputs/*/calibration/
+.prepare.lock
+/# Keep only final loose files in stage output dirs
+!/outputs/*/*.csv
+!/outputs/*/*.json
+!/outputs/*/*.jsonl
+!/outputs/*/*.txt
+!/outputs/*/*.md
+!/outputs/*/*.tsv
+docs
+.opencode
+bkp
+*.zip
+docs
+/third_party
+/data/processed/*
+!/data/processed/annotated_seg_data.db
+logs/
+outputs/

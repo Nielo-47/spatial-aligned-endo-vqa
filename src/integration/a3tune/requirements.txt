@@ -1,0 +1,23 @@
+# Curated runtime dependencies for the A3Tune integration.
+#
+# torch is installed separately from the cu128 index because the upstream
+# requirements files leave it commented out.
+#
+# transformers is provided by the vendored transformers_llava_med1_5 fork via a
+# site-packages symlink, so it is intentionally omitted here.
+accelerate==0.26.0
+peft==0.4.0
+tokenizers==0.15.2
+huggingface-hub==0.29.1
+numpy==1.26.4
+pandas
+opencv-python-headless
+timm==0.9.12
+einops
+bytecode==0.16.0
+sentencepiece
+shortuuid
+tqdm
+pillow
+einops-exts
+protobuf==5.28.2
